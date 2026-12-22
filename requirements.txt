@@ -1,0 +1,8 @@
+pandas
+openpyxl
+chromadb
+sentence-transformers
+anthropic
+langgraph
+chainlit
+python-dotenv

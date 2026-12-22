@@ -1,0 +1,1411 @@
+﻿row_id,analyst_topics,analyst_audience,is_video_desc,sheet,claude_topics,claude_audience,topics_changed,audience_changed
+2,company announcement; conferences & outreach,all,False,tweets,new hire / employee update; conferences & outreach,all,True,False
+3,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+4,company announcement; other,all,False,tweets,other,all,True,False
+5,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+6,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+7,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+8,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+9,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+10,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+11,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+12,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+13,company announcement; research & publications,all,True,tweets,other,all,True,False
+14,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+15,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+16,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+17,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+18,company announcement; research & publications,all,False,tweets,clinical trials & treatment news,all,True,False
+19,company announcement; motivation & support,patients / caregivers,False,tweets,conferences & outreach; general disease info / awareness,HCP / Clinical / R&D,True,True
+20,company announcement; general disease info / awareness,all,False,tweets,clinical trials & treatment news,HCP / Clinical / R&D,True,True
+21,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,HCP / Clinical / R&D,True,True
+22,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,False
+23,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,False
+24,company announcement; other,all,False,tweets,other,all,True,False
+25,company announcement; other,all,False,tweets,other,all,True,False
+26,company announcement; motivation & support,all,False,tweets,other,all,True,False
+27,company announcement; motivation & support,all,True,tweets,other,all,True,False
+28,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+29,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+30,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+32,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+33,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+34,company announcement; general disease info / awareness,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+35,company announcement; motivation & support,all,False,tweets,other,all,True,False
+36,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+37,company announcement; motivation & support,all,False,tweets,research & publications; conferences & outreach,all,True,False
+38,company announcement; research & publications,all,True,tweets,other,all,True,False
+39,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+40,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+41,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+42,company announcement; conferences & outreach,all,False,tweets,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+43,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+44,company announcement; regulatory & approvals,all,False,tweets,company announcement; research & publications,all,True,False
+45,partnership; research & publications,all,False,tweets,research & publications; partnership,HCP / Clinical / R&D,False,True
+46,company announcement; research & publications,all,False,tweets,research & publications; partnership,HCP / Clinical / R&D,True,True
+47,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+48,company announcement; other,all,False,tweets,other,all,True,False
+49,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+50,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+51,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+52,company announcement; new hire / employee update,all,False,tweets,general disease info / awareness; new hire / employee update,all,True,False
+53,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+54,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+55,company announcement; conferences & outreach,all,False,tweets,new hire / employee update,all,True,False
+56,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; partnership,all,True,False
+57,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+58,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+59,company announcement; regulatory & approvals,all,True,tweets,other,all,True,False
+60,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals; partnership; company announcement,all,True,False
+61,company announcement; motivation & support,all,True,tweets,other,all,True,False
+62,company announcement; motivation & support,all,False,tweets,other,all,True,False
+63,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+64,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+65,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+67,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+68,partnership; research & publications,all,False,tweets,general disease info / awareness; partnership,HCP / Clinical / R&D,True,True
+70,company announcement; motivation & support,all,True,tweets,other,all,True,False
+71,company announcement; motivation & support,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+72,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update; partnership,all,True,False
+73,company announcement; conferences & outreach,all,False,tweets,company announcement; new hire / employee update,all,True,False
+74,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+75,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,general disease info / awareness,HCP / Clinical / R&D,True,False
+76,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+77,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+78,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+79,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support; partnership,patients / caregivers,True,True
+80,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+81,company announcement; research & publications,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+82,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+83,company announcement; motivation & support,all,False,tweets,other,all,True,False
+84,company announcement; motivation & support,all,True,tweets,other,all,True,False
+85,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+86,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+87,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,HCP / Clinical / R&D,True,True
+88,company announcement; motivation & support,all,True,tweets,other,all,True,False
+89,company announcement; research & publications,all,False,tweets,general disease info / awareness; partnership; motivation & support,all,True,False
+90,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+91,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; partnership,patients / caregivers,True,True
+92,partnership; research & publications,all,True,tweets,other,all,True,False
+93,company announcement; motivation & support,all,False,tweets,other,all,True,False
+94,company announcement; motivation & support,all,False,tweets,conferences & outreach; research & publications; general disease info / awareness,all,True,False
+95,company announcement; research & publications,all,True,tweets,other,all,True,False
+96,company announcement; research & publications,all,False,tweets,company announcement; clinical trials & treatment news,all,True,False
+97,company announcement; motivation & support,all,False,tweets,other,all,True,False
+98,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+99,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+100,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+101,partnership; research & publications,all,True,tweets,other,all,True,False
+102,company announcement; research & publications,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+103,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+104,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+105,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+106,company announcement; research & publications,patients / caregivers,False,tweets,general disease info / awareness,all,True,True
+107,company announcement; general disease info / awareness,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+108,company announcement; motivation & support,all,True,tweets,other,all,True,False
+109,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+110,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+111,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+112,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+113,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+114,partnership; general disease info / awareness,all,False,tweets,partnership; motivation & support,all,True,False
+116,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+117,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+118,partnership; general disease info / awareness,all,False,tweets,general disease info / awareness; partnership,patients / caregivers,False,True
+119,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+120,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+121,company announcement; motivation & support,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+122,company announcement; motivation & support,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+123,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+124,company announcement; motivation & support,all,False,tweets,conferences & outreach; general disease info / awareness,patients / caregivers,True,True
+125,company announcement; research & publications,all,True,tweets,other,all,True,False
+126,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals,all,True,False
+127,company announcement; motivation & support,all,True,tweets,other,all,True,False
+128,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+129,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+130,partnership; other,all,False,tweets,other,all,True,False
+131,company announcement; other,all,False,tweets,other,all,True,False
+132,partnership; other,all,False,tweets,other,all,True,False
+133,partnership; other,all,False,tweets,other,all,True,False
+134,company announcement; other,all,False,tweets,other,all,True,False
+135,company announcement; other,all,False,tweets,other,all,True,False
+136,company announcement; regulatory & approvals,all,True,tweets,other,all,True,False
+138,company announcement; other,all,False,tweets,motivation & support,all,True,False
+139,partnership; general disease info / awareness,all,False,tweets,partnership; motivation & support,all,True,False
+140,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+141,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+142,partnership; research & publications,all,True,tweets,other,all,True,False
+143,company announcement; conferences & outreach,all,False,tweets,new hire / employee update,all,True,False
+144,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+145,partnership; general disease info / awareness,all,False,tweets,motivation & support,all,True,False
+146,company announcement; other,all,False,tweets,company announcement,all,True,False
+147,partnership; other,all,False,tweets,company announcement; research & publications; partnership,all,True,False
+148,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+149,company announcement; motivation & support,all,True,tweets,other,all,True,False
+150,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+152,company announcement; financial results,investors,True,tweets,other,all,True,True
+153,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+154,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+155,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+156,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+157,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+158,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+159,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+160,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,True
+161,company announcement; research & publications,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+162,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+163,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+164,company announcement; conferences & outreach,all,False,tweets,motivation & support; new hire / employee update,all,True,False
+165,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+166,company announcement; research & publications,all,True,tweets,other,all,True,False
+167,company announcement; research & publications,all,False,tweets,company announcement; clinical trials & treatment news,all,True,False
+168,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+170,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+171,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+172,company announcement; research & publications,all,True,tweets,other,all,True,False
+173,company announcement; research & publications,all,False,tweets,regulatory & approvals; partnership,HCP / Clinical / R&D,True,True
+174,company announcement; other,all,False,tweets,other,all,True,False
+175,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+176,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+177,company announcement; other,all,False,tweets,conferences & outreach; research & publications,all,True,False
+178,company announcement; other,all,False,tweets,other,all,True,False
+179,company announcement; other,all,False,tweets,other,all,True,False
+180,partnership; general disease info / awareness,all,False,tweets,research & publications,all,True,False
+181,partnership; general disease info / awareness,all,False,tweets,motivation & support,all,True,False
+182,partnership; general disease info / awareness,all,False,tweets,motivation & support,all,True,False
+183,partnership; general disease info / awareness,all,False,tweets,conferences & outreach,all,True,False
+184,partnership; general disease info / awareness,all,False,tweets,conferences & outreach,all,True,False
+185,company announcement; motivation & support,all,True,tweets,other,all,True,False
+186,partnership; motivation & support,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+187,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+188,partnership; general disease info / awareness,all,False,tweets,conferences & outreach,all,True,False
+189,company announcement; other,all,False,tweets,other,all,True,False
+190,company announcement; other,all,False,tweets,new hire / employee update; company announcement,all,True,False
+191,company announcement; motivation & support,all,True,tweets,other,all,True,False
+192,company announcement; motivation & support,all,False,tweets,conferences & outreach,all,True,False
+193,company announcement; other,all,False,tweets,other,all,True,False
+194,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+195,company announcement; motivation & support,all,True,tweets,other,all,True,False
+196,partnership; general disease info / awareness,all,False,tweets,research & publications; company announcement,HCP / Clinical / R&D,True,True
+197,partnership; general disease info / awareness,all,False,tweets,general disease info / awareness; conferences & outreach,all,True,False
+198,company announcement; other,all,True,tweets,other,all,True,False
+199,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+200,company announcement; motivation & support,all,True,tweets,other,all,True,False
+201,partnership; general disease info / awareness,all,False,tweets,conferences & outreach; motivation & support,patients / caregivers,True,True
+202,company announcement; motivation & support,all,True,tweets,other,all,True,False
+203,partnership; general disease info / awareness,all,False,tweets,conferences & outreach,all,True,False
+204,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+205,partnership; research & publications,all,False,tweets,research & publications,all,True,False
+206,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+207,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+208,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+209,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+210,company announcement; other,all,True,tweets,other,all,True,False
+211,partnership; general disease info / awareness,all,False,tweets,motivation & support; partnership,patients / caregivers,True,True
+212,company announcement; conferences & outreach,all,False,tweets,new hire / employee update,all,True,False
+213,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+214,company announcement; other,all,False,tweets,other,all,True,False
+215,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,all,True,False
+216,company announcement; research & publications,all,True,tweets,other,all,True,False
+217,partnership; clinical trials & treatment news,all,False,tweets,clinical trials & treatment news; partnership,HCP / Clinical / R&D,False,True
+218,partnership; general disease info / awareness,all,False,tweets,motivation & support; partnership,all,True,False
+219,company announcement; motivation & support,all,True,tweets,other,all,True,False
+220,partnership; general disease info / awareness,all,False,tweets,partnership; general disease info / awareness; conferences & outreach,all,True,False
+221,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+222,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+223,company announcement; general disease info / awareness,all,False,tweets,research & publications,all,True,False
+224,company announcement; motivation & support,all,False,tweets,motivation & support; partnership,all,True,False
+225,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+226,company announcement; research & publications,all,False,tweets,regulatory & approvals; company announcement,all,True,False
+227,partnership; other,all,False,tweets,research & publications; company announcement,HCP / Clinical / R&D,True,True
+228,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+229,company announcement; motivation & support,all,False,tweets,research & publications; motivation & support,all,True,False
+230,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+231,company announcement; general disease info / awareness,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+232,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+233,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+235,company announcement; research & publications,all,True,tweets,other,all,True,False
+236,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+237,company announcement; other,all,False,tweets,other,all,True,False
+238,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,other,all,True,True
+239,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+240,company announcement; other,HCP / Clinical / R&D,False,tweets,other,all,True,True
+241,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+242,company announcement; motivation & support,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+243,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+244,company announcement; motivation & support,all,False,tweets,general disease info / awareness; conferences & outreach; research & publications,all,True,False
+245,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+246,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+247,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+248,company announcement; research & publications,all,True,tweets,other,all,True,False
+249,partnership; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+250,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+251,company announcement; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+252,company announcement; research & publications,all,True,tweets,other,all,True,False
+253,company announcement; general disease info / awareness,all,False,tweets,motivation & support,patients / caregivers,True,True
+254,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+255,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+256,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+257,company announcement; conferences & outreach,all,False,tweets,new hire / employee update,all,True,False
+258,company announcement; motivation & support,all,True,tweets,other,all,True,False
+259,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+260,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+261,company announcement; research & publications,all,True,tweets,other,all,True,False
+262,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+263,company announcement; other,all,False,tweets,other,all,True,False
+264,company announcement; other,all,False,tweets,other,all,True,False
+265,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+266,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; general disease info / awareness,all,True,False
+267,company announcement; motivation & support,all,True,tweets,other,all,True,False
+268,company announcement; motivation & support,all,False,tweets,other,all,True,False
+269,company announcement; other,all,False,tweets,new hire / employee update; company announcement,all,True,False
+270,company announcement; conferences & outreach,all,False,tweets,new hire / employee update,all,True,False
+271,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+272,company announcement; research & publications,all,False,tweets,general disease info / awareness; conferences & outreach; motivation & support,patients / caregivers,True,True
+273,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+274,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+275,company announcement; research & publications,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+276,company announcement; conferences & outreach,all,False,tweets,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+277,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+278,company announcement; research & publications,all,False,tweets,research & publications; company announcement,investors,False,True
+279,company announcement; research & publications,all,True,tweets,other,all,True,False
+280,partnership; general disease info / awareness,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+281,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+282,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+283,company announcement; other,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+284,company announcement; other,all,False,tweets,other,all,True,False
+285,company announcement; conferences & outreach,all,False,tweets,company announcement,all,True,False
+286,company announcement; motivation & support,all,True,tweets,other,all,True,False
+287,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+288,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+289,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+290,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+291,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+292,partnership; other,all,False,tweets,other,all,True,False
+293,company announcement; research & publications,all,True,tweets,other,all,True,False
+294,company announcement; motivation & support,all,False,tweets,other,all,True,False
+295,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+296,company announcement; motivation & support,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+297,company announcement; research & publications,all,True,tweets,other,all,True,False
+298,company announcement; research & publications,all,False,tweets,research & publications; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+299,company announcement; other,all,False,tweets,other,all,True,False
+300,company announcement; other,all,False,tweets,other,all,True,False
+301,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+302,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+303,partnership; general disease info / awareness,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+304,company announcement; other,all,False,tweets,other,all,True,False
+305,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+306,company announcement; conferences & outreach,all,False,tweets,company announcement; research & publications,HCP / Clinical / R&D,True,True
+307,company announcement; clinical trials & treatment news,all,False,tweets,general disease info / awareness,all,True,False
+308,company announcement; research & publications,all,False,tweets,other,all,True,False
+309,company announcement; research & publications,all,True,tweets,other,all,True,False
+310,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals; partnership,all,True,False
+311,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+312,company announcement; conferences & outreach,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+313,company announcement; research & publications,all,True,tweets,other,all,True,False
+315,company announcement; motivation & support,all,True,tweets,other,all,True,False
+316,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+317,company announcement; conferences & outreach,all,False,tweets,partnership; motivation & support,all,True,False
+318,company announcement; other,all,False,tweets,other,all,True,False
+319,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+320,partnership; research & publications,all,False,tweets,new hire / employee update,all,True,False
+321,company announcement; research & publications,HCP / Clinical / R&D,False,tweets,other,all,True,True
+322,partnership; motivation & support,all,False,tweets,other,all,True,False
+323,company announcement; motivation & support,all,False,tweets,new hire / employee update,all,True,False
+324,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+325,company announcement; motivation & support,all,False,tweets,motivation & support,patients / caregivers,True,True
+326,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+327,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+328,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+329,company announcement; other,all,False,tweets,other,all,True,False
+330,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+331,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+332,company announcement; motivation & support,all,True,tweets,other,all,True,False
+333,company announcement; conferences & outreach,all,False,tweets,company announcement,all,True,False
+334,partnership; other,all,True,tweets,other,all,True,False
+335,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+336,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+337,partnership; general disease info / awareness,all,False,tweets,partnership; motivation & support,all,True,False
+338,company announcement; other,all,False,tweets,other,all,True,False
+339,company announcement; research & publications,all,True,tweets,other,all,True,False
+340,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+341,company announcement; research & publications,all,True,tweets,other,all,True,False
+342,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+343,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+344,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+345,company announcement; financial results,investors,True,tweets,other,all,True,True
+346,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+347,company announcement; new hire / employee update,all,False,tweets,new hire / employee update; motivation & support,all,True,False
+348,company announcement; motivation & support,all,True,tweets,other,all,True,False
+349,partnership; research & publications,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+350,company announcement; other,all,False,tweets,other,all,True,False
+351,company announcement; financial results,investors,True,tweets,other,all,True,True
+352,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+353,company announcement; motivation & support,all,True,tweets,other,all,True,False
+354,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+355,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+356,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+357,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+358,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+359,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+360,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+361,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+362,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+363,partnership; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+364,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+365,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+366,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+367,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals,all,True,False
+368,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals,HCP / Clinical / R&D,True,True
+369,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals,patients / caregivers,True,True
+370,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+372,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+373,company announcement; conferences & outreach,all,False,tweets,new hire / employee update; conferences & outreach,all,True,False
+374,company announcement; research & publications,all,True,tweets,other,all,True,False
+375,company announcement; research & publications,all,False,tweets,research & publications,HCP / Clinical / R&D,True,True
+376,company announcement; conferences & outreach,all,False,tweets,company announcement; conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+377,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+378,company announcement; conferences & outreach,all,False,tweets,research & publications; conferences & outreach,all,True,False
+379,company announcement; other,all,False,tweets,other,all,True,False
+380,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+381,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,patients / caregivers,True,True
+382,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+383,company announcement; other,all,False,tweets,other,all,True,False
+384,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+385,company announcement; other,all,False,tweets,partnership,all,True,False
+386,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+387,partnership; general disease info / awareness,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+388,partnership; general disease info / awareness,all,False,tweets,partnership; company announcement; general disease info / awareness,all,True,False
+389,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+390,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+391,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+392,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+393,partnership; other,all,False,tweets,other,all,True,False
+395,partnership; research & publications,all,False,tweets,partnership,all,True,False
+396,company announcement; other,all,False,tweets,other,all,True,False
+398,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+399,partnership; research & publications,all,False,tweets,new hire / employee update,all,True,False
+400,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+401,partnership; motivation & support,all,False,tweets,new hire / employee update; motivation & support,all,True,False
+402,company announcement; other,all,False,tweets,other,all,True,False
+403,company announcement; other,all,False,tweets,other,all,True,False
+404,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+405,company announcement; other,all,False,tweets,other,all,True,False
+406,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+407,company announcement; research & publications,all,True,tweets,other,all,True,False
+408,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; company announcement,all,True,False
+409,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+410,company announcement; research & publications,all,False,tweets,general disease info / awareness,all,True,False
+411,company announcement; other,all,False,tweets,other,all,True,False
+412,company announcement; conferences & outreach,all,False,tweets,partnership; other,all,True,False
+413,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+414,company announcement; other,all,False,tweets,other,all,True,False
+415,company announcement; research & publications,all,True,tweets,other,all,True,False
+416,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+417,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+418,company announcement; conferences & outreach,all,False,tweets,company announcement; partnership; new hire / employee update,all,True,False
+419,company announcement; conferences & outreach,all,False,tweets,motivation & support,patients / caregivers,True,True
+420,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+421,company announcement; conferences & outreach,all,False,tweets,motivation & support,patients / caregivers,True,True
+422,company announcement; other,all,False,tweets,other,all,True,False
+423,company announcement; motivation & support,all,False,tweets,new hire / employee update,all,True,False
+424,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+425,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; motivation & support,patients / caregivers,True,True
+426,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+427,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+428,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+429,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+430,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+431,company announcement; research & publications,all,False,tweets,conferences & outreach,all,True,False
+432,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+433,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+434,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+435,company announcement; other,all,False,tweets,other,all,True,False
+436,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+437,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+438,partnership; motivation & support,all,False,tweets,partnership; motivation & support,patients / caregivers,False,True
+439,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+440,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,other,all,True,True
+441,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+442,company announcement; motivation & support,all,False,tweets,general disease info / awareness; conferences & outreach,patients / caregivers,True,True
+443,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+444,company announcement; motivation & support,all,False,tweets,general disease info / awareness; conferences & outreach,all,True,False
+445,company announcement; motivation & support,all,True,tweets,other,all,True,False
+446,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+447,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+448,partnership; other,all,True,tweets,other,all,True,False
+449,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+450,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+451,partnership; other,all,False,tweets,other,all,True,False
+452,partnership; general disease info / awareness,all,False,tweets,partnership; conferences & outreach,all,True,False
+453,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+454,company announcement; research & publications,all,False,tweets,regulatory & approvals; company announcement,all,True,False
+455,partnership; research & publications,all,False,tweets,partnership; research & publications; company announcement,HCP / Clinical / R&D,True,True
+456,company announcement; motivation & support,all,False,tweets,other,all,True,False
+457,company announcement; motivation & support,all,True,tweets,other,all,True,False
+458,partnership; general disease info / awareness,all,False,tweets,partnership; motivation & support,patients / caregivers,True,True
+459,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+460,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+461,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+462,company announcement; other,all,False,tweets,other,all,True,False
+463,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+464,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; partnership,all,True,False
+465,company announcement; conferences & outreach,all,False,tweets,company announcement; research & publications,all,True,False
+466,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+467,company announcement; other,all,False,tweets,other,all,True,False
+469,company announcement; motivation & support,all,True,tweets,other,all,True,False
+470,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; partnership; motivation & support,all,True,False
+471,company announcement; conferences & outreach,all,False,tweets,partnership; conferences & outreach,all,True,False
+472,company announcement; other,all,False,tweets,other,all,True,False
+473,partnership; other,all,False,tweets,other,all,True,False
+474,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+475,company announcement; financial results,investors,True,tweets,other,all,True,True
+476,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+477,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+478,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+479,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+480,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+481,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+482,partnership; research & publications,all,False,tweets,other,all,True,False
+483,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+484,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+485,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+486,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; partnership,all,True,False
+487,company announcement; other,all,False,tweets,other,all,True,False
+488,company announcement; other,all,False,tweets,other,all,True,False
+489,company announcement; other,all,False,tweets,other,all,True,False
+490,partnership; general disease info / awareness,all,False,tweets,motivation & support; partnership,patients / caregivers,True,True
+491,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+492,company announcement; other,all,False,tweets,other,all,True,False
+493,company announcement; other,all,False,tweets,other,all,True,False
+494,company announcement; other,all,False,tweets,other,all,True,False
+495,company announcement; other,all,False,tweets,other,all,True,False
+496,company announcement; clinical trials & treatment news,all,False,tweets,new hire / employee update,all,True,False
+497,company announcement; other,all,False,tweets,other,all,True,False
+498,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+499,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+500,company announcement; other,all,True,tweets,other,all,True,False
+501,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+502,company announcement; other,all,False,tweets,other,all,True,False
+503,company announcement; other,all,False,tweets,other,all,True,False
+504,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,investors,True,True
+505,company announcement; other,all,True,tweets,other,all,True,False
+506,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+507,company announcement; other,all,False,tweets,other,all,True,False
+508,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+509,partnership; general disease info / awareness,all,False,tweets,partnership; conferences & outreach,all,True,False
+510,company announcement; other,all,False,tweets,other,all,True,False
+511,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,investors,True,True
+512,company announcement; other,all,False,tweets,other,all,True,False
+513,partnership; general disease info / awareness,all,False,tweets,partnership; motivation & support,all,True,False
+514,company announcement; motivation & support,all,True,tweets,other,all,True,False
+515,company announcement; motivation & support,all,False,tweets,new hire / employee update,all,True,False
+516,company announcement; financial results,investors,False,tweets,general disease info / awareness,all,True,True
+517,partnership; other,all,False,tweets,other,all,True,False
+518,company announcement; motivation & support,all,True,tweets,other,all,True,False
+519,company announcement; motivation & support,all,False,tweets,other,all,True,False
+520,company announcement; other,all,True,tweets,other,all,True,False
+521,company announcement; other,all,False,tweets,other,all,True,False
+522,company announcement; motivation & support,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+523,partnership; other,all,False,tweets,other,all,True,False
+524,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+525,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,general disease info / awareness,all,True,True
+526,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+527,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+528,partnership; other,all,False,tweets,other,all,True,False
+529,partnership; general disease info / awareness,patients / caregivers,False,tweets,general disease info / awareness,patients / caregivers,True,False
+530,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; new hire / employee update,all,True,False
+531,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+532,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+533,company announcement; other,all,False,tweets,other,all,True,False
+534,company announcement; motivation & support,all,False,tweets,partnership,all,True,False
+535,company announcement; motivation & support,patients / caregivers,False,tweets,general disease info / awareness; new hire / employee update,all,True,True
+536,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+537,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+538,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+539,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+541,company announcement; other,all,False,tweets,partnership; company announcement,all,True,False
+542,company announcement; research & publications,all,False,tweets,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+543,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+544,company announcement; motivation & support,all,False,tweets,research & publications; conferences & outreach,all,True,False
+545,company announcement; research & publications,all,True,tweets,other,all,True,False
+546,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+547,partnership; research & publications,all,False,tweets,general disease info / awareness; partnership,patients / caregivers,True,True
+548,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+549,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+550,partnership; general disease info / awareness,all,True,tweets,other,all,True,False
+551,company announcement; motivation & support,all,False,tweets,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+552,partnership; other,all,False,tweets,other,all,True,False
+553,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+554,partnership; other,all,False,tweets,other,all,True,False
+555,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+556,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+557,partnership; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+558,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,general disease info / awareness,HCP / Clinical / R&D,True,False
+559,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+560,company announcement; new hire / employee update,all,False,tweets,company announcement,investors,True,True
+561,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+562,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+563,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+564,company announcement; regulatory & approvals,all,True,tweets,other,all,True,False
+566,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+567,company announcement; other,all,False,tweets,motivation & support; company announcement,all,True,False
+568,partnership; other,all,False,tweets,research & publications,all,True,False
+569,company announcement; general disease info / awareness,all,True,tweets,other,all,True,False
+570,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+571,company announcement; conferences & outreach,all,False,tweets,partnership; motivation & support,all,True,False
+572,company announcement; new hire / employee update,all,True,tweets,other,all,True,False
+573,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+574,company announcement; conferences & outreach,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+575,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+576,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+577,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+578,company announcement; other,all,True,tweets,other,all,True,False
+579,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+580,company announcement; research & publications,all,False,tweets,general disease info / awareness,all,True,False
+581,company announcement; new hire / employee update,HCP / Clinical / R&D,False,tweets,new hire / employee update,all,True,True
+582,company announcement; other,all,False,tweets,general disease info / awareness,all,True,False
+583,company announcement; motivation & support,all,False,tweets,general disease info / awareness; research & publications,patients / caregivers,True,True
+584,company announcement; motivation & support,all,False,tweets,partnership; general disease info / awareness,all,True,False
+585,company announcement; motivation & support,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+586,company announcement; other,all,False,tweets,general disease info / awareness,all,True,False
+587,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+588,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals; partnership,HCP / Clinical / R&D,True,True
+589,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+590,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+591,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+592,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+593,company announcement; motivation & support,all,False,tweets,new hire / employee update,all,True,False
+594,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+595,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+596,company announcement; conferences & outreach,all,True,tweets,other,all,True,False
+597,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+598,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; partnership,all,True,False
+599,partnership; research & publications,all,False,tweets,general disease info / awareness; new hire / employee update,all,True,False
+600,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+601,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+602,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+603,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+605,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,general disease info / awareness,all,True,True
+607,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,other,all,True,True
+608,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+609,partnership; other,all,False,tweets,other,all,True,False
+610,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+611,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+614,partnership; other,all,False,tweets,new hire / employee update,all,True,False
+615,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+616,partnership; research & publications,all,False,tweets,conferences & outreach; research & publications,patients / caregivers,True,True
+617,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+618,company announcement; other,all,False,tweets,new hire / employee update; motivation & support,all,True,False
+619,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+620,company announcement; general disease info / awareness,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+621,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+622,company announcement; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+623,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+624,company announcement; general disease info / awareness,patients / caregivers,False,tweets,general disease info / awareness,all,True,True
+625,company announcement; motivation & support,all,False,tweets,conferences & outreach; general disease info / awareness,patients / caregivers,True,True
+626,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+627,company announcement; general disease info / awareness,all,False,tweets,conferences & outreach; general disease info / awareness,HCP / Clinical / R&D,True,True
+628,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+629,company announcement; other,all,False,tweets,other,all,True,False
+630,company announcement; motivation & support,all,False,tweets,other,all,True,False
+631,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+632,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+633,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+634,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+635,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+636,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+637,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+638,company announcement; general disease info / awareness,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+639,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+640,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+641,company announcement; regulatory & approvals,all,False,tweets,other,all,True,False
+642,company announcement; other,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+643,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; partnership,all,True,False
+644,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+645,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+646,company announcement; conferences & outreach,all,False,tweets,research & publications,HCP / Clinical / R&D,True,True
+647,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+648,company announcement; motivation & support,all,False,tweets,other,all,True,False
+649,company announcement; motivation & support,all,False,tweets,other,all,True,False
+650,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+651,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+652,company announcement; general disease info / awareness,all,False,tweets,motivation & support; general disease info / awareness,all,True,False
+653,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+654,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+655,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+656,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+657,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+658,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+659,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+660,company announcement; conferences & outreach,all,False,tweets,motivation & support; research & publications,all,True,False
+661,partnership; general disease info / awareness,all,False,tweets,motivation & support; new hire / employee update,all,True,False
+662,company announcement; conferences & outreach,all,False,tweets,partnership; research & publications,all,True,False
+663,company announcement; conferences & outreach,all,False,tweets,partnership; research & publications,all,True,False
+664,company announcement; conferences & outreach,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+665,company announcement; motivation & support,all,False,tweets,other,all,True,False
+666,company announcement; motivation & support,all,False,tweets,other,all,True,False
+667,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+668,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+669,company announcement; general disease info / awareness,all,False,tweets,motivation & support,all,True,False
+670,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+671,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+672,company announcement; motivation & support,all,False,tweets,research & publications; clinical trials & treatment news,patients / caregivers,True,True
+673,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+674,company announcement; motivation & support,all,False,tweets,research & publications; other,all,True,False
+675,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+676,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+677,company announcement; conferences & outreach,all,False,tweets,new hire / employee update; research & publications,all,True,False
+678,partnership; general disease info / awareness,all,False,tweets,new hire / employee update; motivation & support,all,True,False
+679,company announcement; conferences & outreach,all,False,tweets,partnership; research & publications,all,True,False
+680,company announcement; conferences & outreach,all,False,tweets,general disease info / awareness,all,True,False
+681,company announcement; other,all,False,tweets,general disease info / awareness,all,True,False
+682,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+683,company announcement; motivation & support,all,False,tweets,motivation & support,all,True,False
+684,partnership; motivation & support,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+685,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+686,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+687,company announcement; motivation & support,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+689,company announcement; general disease info / awareness,all,False,tweets,motivation & support,patients / caregivers,True,True
+690,partnership; research & publications,all,False,tweets,regulatory & approvals; company announcement,all,True,False
+691,partnership; general disease info / awareness,all,False,tweets,general disease info / awareness; conferences & outreach,all,True,False
+692,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+693,partnership; other,all,False,tweets,new hire / employee update,all,True,False
+694,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+695,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+696,company announcement; research & publications,all,False,tweets,partnership; general disease info / awareness,all,True,False
+697,company announcement; motivation & support,all,False,tweets,motivation & support,all,True,False
+698,company announcement; general disease info / awareness,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+699,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+701,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+702,partnership; research & publications,all,False,tweets,general disease info / awareness; partnership,all,True,False
+703,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+704,partnership; general disease info / awareness,HCP / Clinical / R&D,False,tweets,general disease info / awareness,all,True,True
+705,partnership; general disease info / awareness,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+706,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,general disease info / awareness; research & publications,all,True,True
+707,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+708,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+709,company announcement; financial results,investors,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+710,company announcement; motivation & support,all,False,tweets,other,all,True,False
+711,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; general disease info / awareness,HCP / Clinical / R&D,True,True
+712,partnership; research & publications,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+713,company announcement; other,all,False,tweets,other,all,True,False
+714,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+715,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+716,partnership; research & publications,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+717,company announcement; research & publications,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+718,partnership; research & publications,all,False,tweets,conferences & outreach; research & publications; general disease info / awareness,HCP / Clinical / R&D,True,True
+719,company announcement; motivation & support,all,False,tweets,other,all,True,False
+720,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+721,company announcement; motivation & support,all,False,tweets,other,all,True,False
+722,company announcement; motivation & support,all,False,tweets,new hire / employee update; general disease info / awareness,all,True,False
+723,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+724,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+725,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+726,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+727,company announcement; motivation & support,all,False,tweets,conferences & outreach; general disease info / awareness,HCP / Clinical / R&D,True,True
+728,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+729,company announcement; research & publications,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+730,company announcement; motivation & support,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+731,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+732,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+733,company announcement; conferences & outreach,all,False,tweets,partnership; company announcement,all,True,False
+734,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+735,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+736,company announcement; general disease info / awareness,all,False,tweets,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+737,company announcement; motivation & support,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+738,company announcement; clinical trials & treatment news,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+739,company announcement; other,all,False,tweets,other,all,True,False
+740,company announcement; motivation & support,all,False,tweets,other,all,True,False
+741,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+742,company announcement; other,all,False,tweets,other,all,True,False
+743,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+744,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+745,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+746,company announcement; motivation & support,all,False,tweets,other,all,True,False
+747,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+748,company announcement; motivation & support,all,False,tweets,other,all,True,False
+749,company announcement; research & publications,all,False,tweets,other,all,True,False
+750,company announcement; motivation & support,all,False,tweets,other,all,True,False
+751,company announcement; motivation & support,all,False,tweets,other,all,True,False
+752,company announcement; research & publications,all,False,tweets,other,all,True,False
+753,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+754,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,other,all,True,True
+755,company announcement; research & publications,all,False,tweets,other,all,True,False
+756,company announcement; other,all,False,tweets,other,all,True,False
+757,partnership; other,all,False,tweets,other,all,True,False
+758,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+759,company announcement; regulatory & approvals,all,False,tweets,other,all,True,False
+760,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+761,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+762,company announcement; conferences & outreach,all,False,tweets,partnership,all,True,False
+763,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+764,company announcement; motivation & support,all,False,tweets,other,all,True,False
+765,company announcement; motivation & support,all,False,tweets,other,all,True,False
+766,company announcement; other,all,False,tweets,other,all,True,False
+767,company announcement; motivation & support,all,False,tweets,other,all,True,False
+768,company announcement; motivation & support,all,False,tweets,other,all,True,False
+769,company announcement; other,all,False,tweets,other,all,True,False
+770,company announcement; other,all,False,tweets,other,all,True,False
+771,company announcement; financial results,all,False,tweets,company announcement,all,True,False
+772,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,general disease info / awareness,all,True,True
+773,company announcement; financial results,HCP / Clinical / R&D,False,tweets,other,all,True,True
+774,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,new hire / employee update; motivation & support,all,True,True
+775,partnership; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+777,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+778,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+779,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+781,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+782,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+783,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+784,company announcement; motivation & support,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+785,company announcement; motivation & support,all,False,tweets,partnership; general disease info / awareness,all,True,False
+786,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+789,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+790,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+791,company announcement; other,all,False,tweets,new hire / employee update; partnership,all,True,False
+792,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,new hire / employee update; motivation & support,all,True,True
+793,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+794,partnership; research & publications,all,False,tweets,partnership; company announcement,all,True,False
+796,company announcement; conferences & outreach,all,False,tweets,new hire / employee update,all,True,False
+797,company announcement; other,all,False,tweets,other,all,True,False
+798,company announcement; research & publications,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+799,partnership; other,all,False,tweets,other,all,True,False
+800,partnership; research & publications,all,False,tweets,general disease info / awareness,all,True,False
+801,company announcement; conferences & outreach,all,False,tweets,research & publications; company announcement,HCP / Clinical / R&D,True,True
+802,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+803,company announcement; other,all,False,tweets,other,all,True,False
+804,company announcement; research & publications,all,False,tweets,regulatory & approvals,HCP / Clinical / R&D,True,True
+805,company announcement; conferences & outreach,all,False,tweets,research & publications; conferences & outreach,all,True,False
+806,partnership; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+807,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+808,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+809,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+810,partnership; research & publications,all,False,tweets,other,all,True,False
+811,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+812,company announcement; motivation & support,all,False,tweets,other,all,True,False
+813,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+814,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+815,company announcement; motivation & support,all,False,tweets,other,all,True,False
+816,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+817,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+818,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+819,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+820,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+821,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+822,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+823,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+824,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+825,company announcement; motivation & support,all,False,tweets,other,all,True,False
+826,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+827,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+828,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+829,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+830,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+831,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+832,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+833,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+834,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+835,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+836,partnership; research & publications,all,False,tweets,other,all,True,False
+837,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+838,company announcement; motivation & support,all,False,tweets,other,all,True,False
+839,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+840,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+841,company announcement; motivation & support,all,False,tweets,other,all,True,False
+842,company announcement; motivation & support,all,False,tweets,other,all,True,False
+843,company announcement; motivation & support,all,False,tweets,other,all,True,False
+844,company announcement; research & publications,all,False,tweets,other,all,True,False
+845,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+846,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+847,company announcement; motivation & support,all,False,tweets,other,all,True,False
+848,company announcement; other,all,False,tweets,other,all,True,False
+849,company announcement; motivation & support,all,False,tweets,other,all,True,False
+850,company announcement; motivation & support,all,False,tweets,other,all,True,False
+851,company announcement; other,all,False,tweets,other,all,True,False
+852,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+853,partnership; general disease info / awareness,all,False,tweets,partnership; motivation & support,all,True,False
+854,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+855,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+856,company announcement; other,all,False,tweets,other,all,True,False
+857,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+858,company announcement; conferences & outreach,all,False,tweets,company announcement; research & publications,HCP / Clinical / R&D,True,True
+859,company announcement; other,all,False,tweets,other,all,True,False
+860,company announcement; research & publications,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+861,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+862,partnership; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+863,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; conferences & outreach; partnership,HCP / Clinical / R&D,True,True
+864,partnership; other,all,False,tweets,other,all,True,False
+865,company announcement; clinical trials & treatment news,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+866,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+867,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+868,partnership; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+869,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+870,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+871,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+872,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; partnership,all,True,False
+873,partnership; other,HCP / Clinical / R&D,False,tweets,other,all,True,True
+875,partnership; research & publications,all,False,tweets,conferences & outreach; research & publications,patients / caregivers,True,True
+876,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+877,partnership; general disease info / awareness,all,False,tweets,conferences & outreach; partnership,all,True,False
+878,company announcement; motivation & support,all,False,tweets,other,all,True,False
+879,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+880,company announcement; motivation & support,all,False,tweets,research & publications; conferences & outreach,patients / caregivers,True,True
+881,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+882,company announcement; conferences & outreach,HCP / Clinical / R&D,False,tweets,other,all,True,True
+883,company announcement; other,all,False,tweets,partnership; company announcement,all,True,False
+884,company announcement; conferences & outreach,all,False,tweets,company announcement; other,all,True,False
+885,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+886,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+887,partnership; general disease info / awareness,all,False,tweets,partnership,all,True,False
+888,partnership; general disease info / awareness,all,False,tweets,motivation & support; clinical trials & treatment news,patients / caregivers,True,True
+889,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,company announcement; research & publications,HCP / Clinical / R&D,True,False
+890,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+891,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+892,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+893,company announcement; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+894,company announcement; motivation & support,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+895,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+896,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+897,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+898,company announcement; research & publications,all,False,tweets,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+899,company announcement; research & publications,all,False,tweets,general disease info / awareness; research & publications,patients / caregivers,True,True
+900,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,True
+901,company announcement; clinical trials & treatment news,all,False,tweets,clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,True
+902,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+903,company announcement; other,all,False,tweets,other,all,True,False
+904,company announcement; conferences & outreach,all,False,tweets,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+905,company announcement; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+906,company announcement; other,all,False,tweets,other,all,True,False
+907,company announcement; conferences & outreach,all,False,tweets,new hire / employee update,all,True,False
+908,company announcement; conferences & outreach,all,False,tweets,regulatory & approvals,HCP / Clinical / R&D,True,True
+909,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+910,company announcement; other,all,False,tweets,other,all,True,False
+911,company announcement; clinical trials & treatment news,all,False,tweets,new hire / employee update,all,True,False
+912,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+913,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,all,True,False
+914,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+915,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+916,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+917,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+918,partnership; other,all,False,tweets,other,all,True,False
+919,company announcement; research & publications,all,False,tweets,company announcement; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+920,company announcement; conferences & outreach,all,False,tweets,research & publications; conferences & outreach,all,True,False
+921,company announcement; other,all,False,tweets,other,all,True,False
+922,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,other,all,True,True
+923,company announcement; motivation & support,all,False,tweets,other,all,True,False
+924,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+925,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+926,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,other,all,True,True
+927,company announcement; research & publications,all,False,tweets,other,all,True,False
+928,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+929,company announcement; other,all,False,tweets,other,all,True,False
+930,partnership; general disease info / awareness,all,False,tweets,company announcement,all,True,False
+931,company announcement; other,all,False,tweets,other,all,True,False
+932,company announcement; conferences & outreach,all,False,tweets,partnership; research & publications,all,True,False
+933,company announcement; other,all,False,tweets,other,all,True,False
+934,company announcement; other,all,False,tweets,new hire / employee update; company announcement,all,True,False
+935,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+936,company announcement; motivation & support,all,False,tweets,other,all,True,False
+937,company announcement; motivation & support,all,False,tweets,other,all,True,False
+938,partnership; other,all,False,tweets,other,all,True,False
+939,partnership; research & publications,all,False,tweets,partnership; research & publications; new hire / employee update,all,True,False
+940,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+941,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+942,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+943,company announcement; regulatory & approvals,all,False,tweets,regulatory & approvals,all,True,False
+944,company announcement; research & publications,all,False,tweets,other,all,True,False
+945,company announcement; research & publications,all,False,tweets,other,all,True,False
+946,company announcement; financial results,investors,False,tweets,other,all,True,True
+947,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+948,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+949,company announcement; motivation & support,all,False,tweets,other,all,True,False
+950,company announcement; motivation & support,all,False,tweets,other,all,True,False
+951,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+952,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+953,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+954,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+955,partnership; other,all,False,tweets,other,all,True,False
+956,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+958,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+959,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+960,company announcement; other,all,False,tweets,company announcement; partnership; new hire / employee update,all,True,False
+961,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+962,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+963,company announcement; other,all,False,tweets,other,all,True,False
+964,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+965,partnership; research & publications,all,False,tweets,research & publications; company announcement,all,True,False
+966,partnership; general disease info / awareness,all,False,tweets,partnership; research & publications,all,True,False
+967,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+968,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+969,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+970,company announcement; clinical trials & treatment news,all,False,tweets,clinical trials & treatment news; partnership,HCP / Clinical / R&D,True,True
+971,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+972,company announcement; motivation & support,all,False,tweets,general disease info / awareness; research & publications; new hire / employee update,all,True,False
+974,partnership; general disease info / awareness,all,False,tweets,partnership; new hire / employee update,all,True,False
+975,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+976,company announcement; motivation & support,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+977,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+978,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+979,company announcement; conferences & outreach,all,False,tweets,research & publications; motivation & support,all,True,False
+980,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+981,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+982,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+983,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+984,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+985,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+986,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+987,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+988,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+989,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+990,company announcement; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+991,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+992,company announcement; other,all,False,tweets,other,all,True,False
+993,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+994,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+995,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+996,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+997,company announcement; research & publications,all,False,tweets,company announcement; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+998,company announcement; other,all,False,tweets,other,all,True,False
+999,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1000,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+1001,company announcement; regulatory & approvals,all,False,tweets,partnership; conferences & outreach,HCP / Clinical / R&D,True,True
+1002,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+1003,company announcement; new hire / employee update,all,False,tweets,new hire / employee update; motivation & support,all,True,False
+1004,partnership; other,all,False,tweets,other,all,True,False
+1005,partnership; research & publications,all,False,tweets,partnership; company announcement,all,True,False
+1006,company announcement; motivation & support,all,False,tweets,motivation & support,all,True,False
+1007,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+1008,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+1009,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+1010,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1011,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,other,all,True,True
+1012,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1013,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1014,partnership; other,all,False,tweets,other,all,True,False
+1015,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1016,company announcement; other,all,False,tweets,other,all,True,False
+1017,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+1018,company announcement; other,all,False,tweets,other,all,True,False
+1019,partnership; research & publications,all,False,tweets,partnership; conferences & outreach,HCP / Clinical / R&D,True,True
+1020,company announcement; other,all,False,tweets,other,all,True,False
+1021,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,all,True,False
+1022,company announcement; motivation & support,patients / caregivers,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,False
+1023,company announcement; research & publications,all,False,tweets,other,all,True,False
+1024,company announcement; motivation & support,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+1025,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1026,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1027,company announcement; general disease info / awareness,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1028,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1029,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1030,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+1031,company announcement; general disease info / awareness,all,False,tweets,research & publications,all,True,False
+1032,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1033,company announcement; motivation & support,all,False,tweets,research & publications; clinical trials & treatment news,all,True,False
+1034,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1035,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1036,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1037,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1038,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1039,company announcement; general disease info / awareness,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1040,company announcement; motivation & support,all,False,tweets,research & publications; clinical trials & treatment news,patients / caregivers,True,True
+1041,partnership; general disease info / awareness,all,False,tweets,motivation & support; general disease info / awareness,patients / caregivers,True,True
+1042,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1043,company announcement; research & publications,HCP / Clinical / R&D,False,tweets,company announcement; partnership,HCP / Clinical / R&D,True,False
+1044,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1045,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+1046,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1047,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1048,company announcement; general disease info / awareness,all,False,tweets,research & publications,all,True,False
+1049,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1050,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1051,company announcement; general disease info / awareness,all,False,tweets,research & publications,all,True,False
+1052,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1053,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,patients / caregivers,True,True
+1054,partnership; research & publications,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1055,partnership; research & publications,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+1056,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1057,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1058,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1059,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1060,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1061,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1062,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+1063,partnership; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+1064,company announcement; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+1066,company announcement; motivation & support,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1067,company announcement; conferences & outreach,all,False,tweets,partnership; research & publications; general disease info / awareness,all,True,False
+1068,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1069,company announcement; conferences & outreach,all,False,tweets,partnership; conferences & outreach; general disease info / awareness,all,True,False
+1070,company announcement; other,all,False,tweets,company announcement; new hire / employee update,all,True,False
+1071,partnership; general disease info / awareness,all,False,tweets,motivation & support; general disease info / awareness,all,True,False
+1072,partnership; research & publications,all,False,tweets,new hire / employee update; research & publications,all,True,False
+1073,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+1074,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,research & publications,all,True,True
+1075,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+1076,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+1077,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1078,company announcement; motivation & support,all,False,tweets,research & publications; clinical trials & treatment news,patients / caregivers,True,True
+1079,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+1080,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,research & publications,all,True,True
+1081,partnership; general disease info / awareness,all,False,tweets,company announcement; partnership; research & publications,HCP / Clinical / R&D,True,True
+1082,partnership; research & publications,all,False,tweets,motivation & support,all,True,False
+1083,company announcement; other,all,False,tweets,other,all,True,False
+1085,company announcement; new hire / employee update,all,False,tweets,new hire / employee update; research & publications,all,True,False
+1086,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; partnership,investors,True,True
+1087,company announcement; research & publications,all,False,tweets,company announcement; regulatory & approvals,all,True,False
+1088,company announcement; other,all,False,tweets,other,all,True,False
+1089,company announcement; research & publications,patients / caregivers,False,tweets,motivation & support,patients / caregivers,True,False
+1090,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+1091,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1092,partnership; other,all,False,tweets,other,all,True,False
+1093,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+1094,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1095,company announcement; other,all,False,tweets,new hire / employee update; research & publications,all,True,False
+1096,company announcement; other,all,False,tweets,partnership; motivation & support,all,True,False
+1097,partnership; other,all,False,tweets,company announcement; other,all,True,False
+1098,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+1100,company announcement; conferences & outreach,all,False,tweets,research & publications,all,True,False
+1101,company announcement; conferences & outreach,all,False,tweets,research & publications; partnership,all,True,False
+1102,company announcement; motivation & support,all,False,tweets,conferences & outreach; partnership,HCP / Clinical / R&D,True,True
+1103,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1104,company announcement; other,all,False,tweets,partnership,all,True,False
+1105,partnership; research & publications,all,False,tweets,new hire / employee update; conferences & outreach,all,True,False
+1106,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+1107,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,new hire / employee update,all,True,True
+1108,company announcement; motivation & support,all,False,tweets,motivation & support,patients / caregivers,True,True
+1109,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+1110,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,other,all,True,True
+1111,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+1112,company announcement; general disease info / awareness,all,False,tweets,other,all,True,False
+1113,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,investors,True,True
+1114,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,all,True,False
+1115,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,investors,True,True
+1116,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1117,company announcement; other,all,False,tweets,motivation & support,all,True,False
+1119,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1120,company announcement; research & publications,all,False,tweets,research & publications; general disease info / awareness,HCP / Clinical / R&D,True,True
+1121,company announcement; other,all,False,tweets,other,all,True,False
+1122,company announcement; regulatory & approvals,all,False,tweets,other,all,True,False
+1123,partnership; other,all,False,tweets,other,all,True,False
+1124,company announcement; other,all,False,tweets,new hire / employee update; motivation & support,all,True,False
+1125,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1126,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; partnership,HCP / Clinical / R&D,True,True
+1127,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1128,company announcement; other,all,False,tweets,research & publications,HCP / Clinical / R&D,True,True
+1129,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+1131,company announcement; new hire / employee update,all,False,tweets,new hire / employee update; conferences & outreach,all,True,False
+1132,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,investors,True,True
+1134,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,investors,True,True
+1135,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1136,company announcement; motivation & support,all,False,tweets,research & publications; new hire / employee update,all,True,False
+1137,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; partnership,all,True,False
+1139,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1140,company announcement; other,all,False,tweets,new hire / employee update; general disease info / awareness,all,True,False
+1142,company announcement; other,all,False,tweets,other,all,True,False
+1143,company announcement; clinical trials & treatment news,all,False,tweets,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+1144,company announcement; clinical trials & treatment news,all,False,tweets,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+1145,company announcement; research & publications,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+1146,company announcement; other,all,False,tweets,motivation & support,all,True,False
+1147,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,research & publications,all,True,True
+1148,company announcement; research & publications,all,False,tweets,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+1149,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+1151,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1152,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+1154,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+1155,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1156,company announcement; other,all,False,tweets,other,all,True,False
+1157,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1158,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+1159,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1160,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+1162,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+1163,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+1164,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,motivation & support,patients / caregivers,True,True
+1165,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1166,partnership; general disease info / awareness,all,False,tweets,other,all,True,False
+1167,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,other,all,True,True
+1168,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1169,company announcement; research & publications,all,False,tweets,research & publications,all,True,False
+1171,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+1172,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1173,company announcement; other,all,False,tweets,research & publications; new hire / employee update,all,True,False
+1174,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1175,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+1177,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,other,all,True,True
+1178,company announcement; research & publications,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+1179,company announcement; motivation & support,all,False,tweets,partnership; general disease info / awareness,all,True,False
+1180,company announcement; other,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+1181,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1182,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1183,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1184,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1185,company announcement; new hire / employee update,all,False,tweets,other,all,True,False
+1186,company announcement; motivation & support,all,False,tweets,motivation & support,patients / caregivers,True,True
+1187,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+1188,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1189,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1190,company announcement; motivation & support,HCP / Clinical / R&D,False,tweets,motivation & support,all,True,True
+1191,company announcement; other,all,False,tweets,other,all,True,False
+1192,partnership; general disease info / awareness,all,False,tweets,new hire / employee update,all,True,False
+1193,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+1194,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1195,company announcement; motivation & support,all,False,tweets,research & publications,all,True,False
+1196,partnership; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+1197,company announcement; financial results,investors,False,tweets,financial results,investors,True,False
+1198,company announcement; motivation & support,all,False,tweets,other,all,True,False
+1199,company announcement; conferences & outreach,all,False,tweets,other,all,True,False
+1201,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1202,partnership; research & publications,all,False,tweets,new hire / employee update,all,True,False
+1203,partnership; motivation & support,HCP / Clinical / R&D,False,tweets,new hire / employee update; motivation & support,patients / caregivers,True,True
+1204,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1206,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1207,company announcement; general disease info / awareness,HCP / Clinical / R&D,False,tweets,general disease info / awareness,all,True,True
+1208,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1209,partnership; research & publications,all,False,tweets,new hire / employee update,all,True,False
+1210,company announcement; research & publications,all,False,tweets,regulatory & approvals,all,True,False
+1211,company announcement; motivation & support,all,False,tweets,new hire / employee update,all,True,False
+1212,partnership; general disease info / awareness,all,False,tweets,research & publications; general disease info / awareness,all,True,False
+1213,company announcement; motivation & support,all,False,tweets,general disease info / awareness; partnership,all,True,False
+1214,company announcement; motivation & support,all,False,tweets,motivation & support,patients / caregivers,True,True
+1215,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+1216,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; research & publications,all,True,False
+1217,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+1218,company announcement; other,all,False,tweets,conferences & outreach; new hire / employee update,all,True,False
+1219,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1220,company announcement; motivation & support,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+1221,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+1222,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+1223,company announcement; new hire / employee update,all,False,tweets,partnership,all,True,False
+1224,partnership; research & publications,all,False,tweets,partnership; company announcement,all,True,False
+1225,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1226,company announcement; motivation & support,all,False,tweets,research & publications,patients / caregivers,True,True
+1227,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,all,True,False
+1228,partnership; motivation & support,all,False,tweets,general disease info / awareness,all,True,False
+1229,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness,patients / caregivers,True,True
+1230,partnership; other,all,False,tweets,new hire / employee update,all,True,False
+1231,partnership; motivation & support,all,False,tweets,motivation & support,patients / caregivers,True,True
+1232,company announcement; clinical trials & treatment news,all,False,tweets,clinical trials & treatment news,HCP / Clinical / R&D,True,True
+1233,company announcement; clinical trials & treatment news,all,False,tweets,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,False,True
+1234,company announcement; conferences & outreach,all,False,tweets,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+1235,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+1236,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1237,company announcement; other,all,False,tweets,new hire / employee update,all,True,False
+1238,company announcement; general disease info / awareness,all,False,tweets,general disease info / awareness; motivation & support,patients / caregivers,True,True
+1239,company announcement; clinical trials & treatment news,all,False,tweets,partnership; conferences & outreach,all,True,False
+1240,company announcement; motivation & support,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+1241,company announcement; research & publications,all,False,tweets,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+1242,company announcement; other,all,False,tweets,motivation & support; new hire / employee update,all,True,False
+1243,partnership; other,all,False,tweets,new hire / employee update,all,True,False
+1244,company announcement; conferences & outreach,all,False,tweets,conferences & outreach,HCP / Clinical / R&D,True,True
+1245,company announcement; new hire / employee update,all,False,tweets,new hire / employee update,all,True,False
+2,clinical trials & treatment news,all,False,press,company announcement; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+3,company announcement; other,all,False,press,motivation & support; partnership,patients / caregivers,True,True
+4,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+5,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,False,True
+6,clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+7,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+8,company announcement; other,all,False,press,company announcement; research & publications,all,True,False
+9,clinical trials & treatment news,all,False,press,research & publications; clinical trials & treatment news; partnership,HCP / Clinical / R&D,True,True
+11,company announcement; conferences & outreach,all,False,press,partnership; new hire / employee update,all,True,False
+12,company announcement; research & publications,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+13,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+14,clinical trials & treatment news,all,False,press,clinical trials & treatment news; regulatory & approvals,HCP / Clinical / R&D,True,True
+16,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news,HCP / Clinical / R&D,True,True
+17,company announcement; financial results,investors,False,press,financial results,investors,True,False
+18,company announcement; other,all,False,press,partnership; motivation & support,all,True,False
+19,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+20,company announcement; research & publications,all,False,press,research & publications; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+21,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+22,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+23,company announcement; other,all,False,press,company announcement; other,patients / caregivers,False,True
+24,company announcement; financial results,investors,False,press,financial results,investors,True,False
+25,partnership; research & publications,all,False,press,partnership; research & publications; company announcement,HCP / Clinical / R&D,True,True
+26,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,True
+27,clinical trials & treatment news,all,False,press,clinical trials & treatment news; company announcement,all,True,False
+28,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+30,company announcement; research & publications,all,False,press,clinical trials & treatment news; partnership; regulatory & approvals,HCP / Clinical / R&D,True,True
+31,company announcement; other,all,False,press,new hire / employee update; partnership,all,True,False
+32,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+33,company announcement; financial results,investors,False,press,financial results,investors,True,False
+34,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,False,True
+35,company announcement; motivation & support,all,False,press,partnership; motivation & support; company announcement,all,True,False
+36,company announcement; clinical trials & treatment news,HCP / Clinical / R&D,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,False
+37,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+38,company announcement; regulatory & approvals,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+39,company announcement; research & publications,HCP / Clinical / R&D,False,press,clinical trials & treatment news; research & publications; regulatory & approvals,HCP / Clinical / R&D,True,False
+40,company announcement; clinical trials & treatment news,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+41,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news; partnership,HCP / Clinical / R&D,True,True
+42,company announcement; clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+43,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+44,company announcement; research & publications,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+45,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+47,company announcement; conferences & outreach,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+48,company announcement; other,all,False,press,new hire / employee update; partnership; conferences & outreach,all,True,False
+49,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news; general disease info / awareness,all,True,False
+50,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+51,company announcement; motivation & support,all,False,press,motivation & support; company announcement,patients / caregivers,False,True
+52,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+54,company announcement; other,all,False,press,general disease info / awareness; conferences & outreach,patients / caregivers,True,True
+55,company announcement; conferences & outreach,all,False,press,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+56,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,False,True
+57,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news,HCP / Clinical / R&D,True,True
+58,clinical trials & treatment news,all,False,press,regulatory & approvals,all,True,False
+59,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+60,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+61,company announcement; other,all,False,press,partnership; motivation & support; company announcement,all,True,False
+62,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+63,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+64,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news; company announcement,all,True,False
+65,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+66,partnership; research & publications,all,False,press,partnership; company announcement,all,True,False
+67,company announcement; financial results,investors,False,press,financial results,investors,True,False
+68,company announcement; financial results,investors,False,press,financial results,investors,True,False
+69,company announcement; other,all,False,press,conferences & outreach,HCP / Clinical / R&D,True,True
+70,company announcement; other,all,False,press,company announcement; partnership,patients / caregivers,True,True
+71,clinical trials & treatment news,all,False,press,company announcement; regulatory & approvals,all,True,False
+72,clinical trials & treatment news,all,False,press,company announcement; clinical trials & treatment news,all,True,False
+73,partnership; research & publications,all,False,press,partnership; research & publications; company announcement,all,True,False
+74,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+75,partnership; research & publications,all,False,press,partnership; company announcement; research & publications,all,True,False
+77,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news; company announcement,all,True,False
+78,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+79,company announcement; other,all,False,press,company announcement,all,True,False
+80,company announcement; research & publications,HCP / Clinical / R&D,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,False
+81,company announcement; research & publications,HCP / Clinical / R&D,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,False
+82,company announcement; research & publications,HCP / Clinical / R&D,False,press,conferences & outreach; clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,False
+83,company announcement; conferences & outreach,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+84,partnership; research & publications,all,False,press,partnership; research & publications; company announcement,all,True,False
+85,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+86,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+87,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+88,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+89,clinical trials & treatment news,all,False,press,regulatory & approvals; partnership,all,True,False
+90,company announcement; conferences & outreach,all,False,press,other,all,True,False
+91,company announcement; other,all,False,press,company announcement; partnership,all,True,False
+92,clinical trials & treatment news,all,False,press,regulatory & approvals,HCP / Clinical / R&D,True,True
+93,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+94,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+95,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+96,company announcement; motivation & support,all,False,press,motivation & support; partnership; general disease info / awareness,patients / caregivers,True,True
+97,company announcement; regulatory & approvals,all,False,press,general disease info / awareness; motivation & support,all,True,False
+98,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+99,company announcement; financial results,investors,False,press,financial results,investors,True,False
+100,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+101,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+102,partnership; research & publications,all,False,press,company announcement; research & publications,all,True,False
+103,company announcement; general disease info / awareness,all,False,press,partnership; motivation & support; new hire / employee update,all,True,False
+104,company announcement; new hire / employee update,all,False,press,new hire / employee update,all,True,False
+105,company announcement; clinical trials & treatment news,all,False,press,conferences & outreach; clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,True
+107,company announcement; research & publications,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+108,company announcement; other,all,False,press,partnership; company announcement; general disease info / awareness,all,True,False
+109,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+110,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+111,company announcement; motivation & support,all,False,press,motivation & support; company announcement,patients / caregivers,False,True
+112,company announcement; other,all,False,press,motivation & support; company announcement,all,True,False
+113,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+114,company announcement; financial results,investors,False,press,financial results,investors,True,False
+115,company announcement; clinical trials & treatment news,all,False,press,conferences & outreach; clinical trials & treatment news; general disease info / awareness,HCP / Clinical / R&D,True,True
+116,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+118,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+119,clinical trials & treatment news,all,False,press,company announcement; clinical trials & treatment news,all,True,False
+120,company announcement; other,all,False,press,research & publications; company announcement,HCP / Clinical / R&D,True,True
+121,company announcement; clinical trials & treatment news,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+122,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+123,clinical trials & treatment news,all,False,press,other,all,True,False
+125,company announcement; financial results,investors,False,press,financial results,investors,True,False
+126,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+127,company announcement; clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+128,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+129,clinical trials & treatment news,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+130,partnership; research & publications,all,False,press,company announcement; partnership,all,True,False
+131,company announcement; other,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+133,company announcement; other,all,False,press,new hire / employee update,all,True,False
+134,company announcement; clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+135,company announcement; research & publications,all,False,press,general disease info / awareness; research & publications,patients / caregivers,True,True
+136,company announcement; financial results,investors,False,press,financial results,investors,True,False
+137,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+138,company announcement; other,all,False,press,research & publications; conferences & outreach,HCP / Clinical / R&D,True,True
+139,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+140,company announcement; clinical trials & treatment news,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+141,company announcement; research & publications,HCP / Clinical / R&D,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,False
+142,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+143,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+144,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach; regulatory & approvals,HCP / Clinical / R&D,True,True
+145,company announcement; research & publications,HCP / Clinical / R&D,False,press,clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,False
+146,company announcement; research & publications,HCP / Clinical / R&D,False,press,research & publications; clinical trials & treatment news,HCP / Clinical / R&D,True,False
+147,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+148,clinical trials & treatment news,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+149,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach; regulatory & approvals,HCP / Clinical / R&D,True,True
+150,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+151,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+152,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+153,partnership; research & publications,all,False,press,partnership; company announcement; research & publications,all,True,False
+154,company announcement; motivation & support,all,False,press,company announcement; motivation & support,patients / caregivers,False,True
+155,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+156,company announcement; regulatory & approvals,all,False,press,clinical trials & treatment news,HCP / Clinical / R&D,True,True
+157,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+159,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+160,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+162,partnership; research & publications,all,False,press,clinical trials & treatment news; regulatory & approvals; partnership,HCP / Clinical / R&D,True,True
+163,company announcement; motivation & support,all,False,press,motivation & support; conferences & outreach,patients / caregivers,True,True
+164,company announcement; other,all,False,press,company announcement; partnership; motivation & support,patients / caregivers,True,True
+165,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,True
+166,company announcement; regulatory & approvals,all,False,press,clinical trials & treatment news; regulatory & approvals,HCP / Clinical / R&D,True,True
+167,company announcement; other,all,False,press,conferences & outreach; clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+168,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+169,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+170,company announcement; clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+171,clinical trials & treatment news,all,False,press,regulatory & approvals; general disease info / awareness,patients / caregivers,True,True
+172,partnership; research & publications,all,False,press,partnership; company announcement; research & publications,all,True,False
+173,company announcement; other,all,False,press,company announcement; partnership; research & publications,all,True,False
+174,company announcement; regulatory & approvals,all,False,press,clinical trials & treatment news; regulatory & approvals,HCP / Clinical / R&D,True,True
+175,company announcement; other,all,False,press,company announcement; partnership,all,True,False
+176,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+177,company announcement; other,all,False,press,company announcement; research & publications,HCP / Clinical / R&D,True,True
+178,company announcement; regulatory & approvals,all,False,press,regulatory & approvals,all,True,False
+179,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+180,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+181,company announcement; clinical trials & treatment news,HCP / Clinical / R&D,False,press,clinical trials & treatment news; research & publications,HCP / Clinical / R&D,True,False
+182,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+183,company announcement; financial results,investors,False,press,financial results,investors,True,False
+184,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+185,company announcement; financial results,investors,False,press,financial results,investors,True,False
+186,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+187,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+189,clinical trials & treatment news,all,False,press,company announcement; regulatory & approvals,all,True,False
+190,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+191,company announcement; financial results,investors,False,press,financial results; regulatory & approvals; clinical trials & treatment news,investors,True,False
+192,company announcement; conferences & outreach,all,False,press,conferences & outreach; research & publications,HCP / Clinical / R&D,True,True
+193,company announcement; conferences & outreach,all,False,press,company announcement; motivation & support,patients / caregivers,True,True
+194,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+195,company announcement; other,all,False,press,company announcement; regulatory & approvals,all,True,False
+196,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,all,True,False
+197,company announcement; regulatory & approvals; clinical trials & treatment news,all,False,press,regulatory & approvals; company announcement,all,True,False
+198,company announcement; clinical trials & treatment news,HCP / Clinical / R&D,False,press,clinical trials & treatment news,HCP / Clinical / R&D,True,False
+199,clinical trials & treatment news,all,False,press,regulatory & approvals,all,True,False
+200,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+201,company announcement; research & publications,all,False,press,partnership; general disease info / awareness,patients / caregivers,True,True
+202,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+203,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+204,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news; company announcement,HCP / Clinical / R&D,True,True
+205,company announcement; research & publications; motivation & support,all,False,press,research & publications; general disease info / awareness,HCP / Clinical / R&D,True,True
+206,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+208,partnership; research & publications,all,False,press,partnership; research & publications,HCP / Clinical / R&D,False,True
+209,company announcement; conferences & outreach,all,False,press,conferences & outreach,investors,True,True
+210,company announcement; research & publications,HCP / Clinical / R&D,False,press,clinical trials & treatment news; conferences & outreach,HCP / Clinical / R&D,True,False
+211,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+212,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+213,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+214,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+215,company announcement; conferences & outreach; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+216,company announcement; regulatory & approvals,all,False,press,regulatory & approvals; clinical trials & treatment news; general disease info / awareness,all,True,False
+217,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; regulatory & approvals,all,True,False
+218,company announcement; financial results,investors,False,press,financial results,investors,True,False
+219,company announcement; regulatory & approvals,all,False,press,clinical trials & treatment news; regulatory & approvals,HCP / Clinical / R&D,True,True
+220,company announcement; research & publications,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+221,clinical trials & treatment news,all,False,press,regulatory & approvals; clinical trials & treatment news,HCP / Clinical / R&D,True,True
+222,company announcement; general disease info / awareness,all,False,press,partnership; general disease info / awareness; motivation & support,all,True,False
+223,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,False,True
+224,company announcement; clinical trials & treatment news,all,False,press,clinical trials & treatment news; company announcement,HCP / Clinical / R&D,False,True
+226,company announcement; conferences & outreach,all,False,press,conferences & outreach; clinical trials & treatment news,HCP / Clinical / R&D,True,True

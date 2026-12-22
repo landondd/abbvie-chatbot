@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# Python / environment
+.venv/
+.venv.nosync/
+__pycache__/
+*.pyc
+
+# Mac / Chainlit
+.DS_Store
+.files/
